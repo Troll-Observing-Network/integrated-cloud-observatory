@@ -4,10 +4,10 @@ title: "Data Dashboards"
 
 ---
 
-[![](weather-icon.png){width=30%}](https://stephenhudson.net/weather-display-troll-taf)
+[![](weather-icon.png){width=30%}](https://ops.snotroll.org/ico-display)
 
 ---
 
-[![](operations-icon.png){width=50%}](http://10.43.54.13:7202/tone-ico_operations_dashboard)
+[![](operations-icon.png){width=50%}](https://ops.snotroll.org/snotroll_ops_mirror)
 
 ---
