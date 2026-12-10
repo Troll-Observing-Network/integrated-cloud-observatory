@@ -9,8 +9,8 @@
 <link>https://troll-observing-network.github.io/integrated-cloud-observatory/blog.html</link>
 <atom:link href="https://troll-observing-network.github.io/integrated-cloud-observatory/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.9.28</generator>
-<lastBuildDate>Mon, 24 Feb 2025 08:00:00 GMT</lastBuildDate>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Mon, 24 Feb 2025 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Goodbye, Troll…</title>
   <dc:creator>Von P. Walden</dc:creator>
@@ -39,7 +39,7 @@
  ]]></description>
   <category>thanks</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/goodbye/</guid>
-  <pubDate>Mon, 24 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 24 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/goodbye/tone-ico.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -65,7 +65,7 @@
  ]]></description>
   <category>thanks</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/thank-you/</guid>
-  <pubDate>Sun, 16 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 16 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/thank-you/20250215_125518.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -174,7 +174,7 @@
  ]]></description>
   <category>station life</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/troll-life/</guid>
-  <pubDate>Sun, 16 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 16 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/troll-life/TrollTemperatureStoriesAll.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -211,7 +211,7 @@
  ]]></description>
   <category>recreation</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/beautiful-place/</guid>
-  <pubDate>Sat, 15 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Sat, 15 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/beautiful-place/beautiful-place2.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -243,7 +243,7 @@
   <category>science</category>
   <category>data</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/weather-balloon-data/</guid>
-  <pubDate>Fri, 14 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Fri, 14 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/weather-balloon-data/sonde-data1.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
@@ -268,7 +268,7 @@
  ]]></description>
   <category>science</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/up-up-and-away/</guid>
-  <pubDate>Wed, 12 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Wed, 12 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/up-up-and-away/UpUpAndAway.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -299,7 +299,7 @@
  ]]></description>
   <category>science</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/snow-science/</guid>
-  <pubDate>Thu, 06 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Thu, 06 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/snow-science/snow-science-3.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -325,7 +325,7 @@
   <category>science</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/radar-on-the-move/</guid>
-  <pubDate>Mon, 03 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 03 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/radar-on-the-move/radar-installed.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -368,7 +368,7 @@
   <category>data</category>
   <category>science</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/DATA/</guid>
-  <pubDate>Sun, 02 Feb 2025 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 02 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/DATA/the-crew.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -395,7 +395,7 @@
   <category>science</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/put-this-on-your-radar/</guid>
-  <pubDate>Tue, 28 Jan 2025 03:50:00 GMT</pubDate>
+  <pubDate>Mon, 27 Jan 2025 19:50:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/put-this-on-your-radar/CloudRadar.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -433,7 +433,7 @@
  ]]></description>
   <category>science</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/one-big-lift/</guid>
-  <pubDate>Sun, 26 Jan 2025 06:00:00 GMT</pubDate>
+  <pubDate>Sat, 25 Jan 2025 22:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/one-big-lift/ICOsonde1.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -478,7 +478,7 @@
   <category>news</category>
   <category>science</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/microclimates-are-full-of-surprises/</guid>
-  <pubDate>Sat, 25 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Sat, 25 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/microclimates-are-full-of-surprises/ancientPetralVomit.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -513,7 +513,7 @@
   <category>news</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/home-away-from-home/</guid>
-  <pubDate>Tue, 21 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Tue, 21 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/home-away-from-home/station_sign.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -561,7 +561,7 @@
   <category>news</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/arrived/</guid>
-  <pubDate>Mon, 20 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 20 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/arrived/plane.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -716,8 +716,34 @@ Prof. Von Walden (Atmospheric Scientist) is a professor in the [Civil Engineerin
   <category>general</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/who-are-we/</guid>
-  <pubDate>Sun, 19 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Sun, 19 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/who-are-we/penguin_team.webp" medium="image" type="image/webp"/>
+</item>
+<item>
+  <title>A different type of train</title>
+  <dc:creator>Von P. Walden</dc:creator>
+  <link>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>This might be a different type of train than you’re used to. First of all, this train travels on skis, not tracks. Second, this train will travel across the Fimbul Ice Shelf and then onto the Antarctic continent at Troll Station. It will deliver some very important cargo for the ICO. Some of the containers shown in the image contain equipment for the ICO and will soon become buildings that house the ICO. Our field team is flying to Cape Town today and is super happy (and relieved) to see this train moving!!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/containers-geir-ove-aspnes_2025-01-17-124221.jpg" class="img-fluid figure-img"></p>
+<figcaption>Cargo train ready to move out</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <category>general</category>
+  <category>deployment</category>
+  <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/</guid>
+  <pubDate>Fri, 17 Jan 2025 00:00:00 GMT</pubDate>
+  <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/containers-geir-ove-aspnes_2025-01-17-124221.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>First stop. Prague</title>
@@ -743,34 +769,8 @@ Prof. Von Walden (Atmospheric Scientist) is a professor in the [Civil Engineerin
   <category>general</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/first-stop-Prague/</guid>
-  <pubDate>Fri, 17 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Fri, 17 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/first-stop-Prague/inflight-meal.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>A different type of train</title>
-  <dc:creator>Von P. Walden</dc:creator>
-  <link>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>This might be a different type of train than you’re used to. First of all, this train travels on skis, not tracks. Second, this train will travel across the Fimbul Ice Shelf and then onto the Antarctic continent at Troll Station. It will deliver some very important cargo for the ICO. Some of the containers shown in the image contain equipment for the ICO and will soon become buildings that house the ICO. Our field team is flying to Cape Town today and is super happy (and relieved) to see this train moving!!</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/containers-geir-ove-aspnes_2025-01-17-124221.jpg" class="img-fluid figure-img"></p>
-<figcaption>Cargo train ready to move out</figcaption>
-</figure>
-</div>
-
-
-
- ]]></description>
-  <category>general</category>
-  <category>deployment</category>
-  <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/</guid>
-  <pubDate>Fri, 17 Jan 2025 08:00:00 GMT</pubDate>
-  <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/a-different-type-of-train/containers-geir-ove-aspnes_2025-01-17-124221.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>On the move…</title>
@@ -809,7 +809,7 @@ Prof. Von Walden (Atmospheric Scientist) is a professor in the [Civil Engineerin
   <category>general</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/on-the-move/</guid>
-  <pubDate>Wed, 15 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Wed, 15 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/on-the-move/on-the-move2.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -839,7 +839,7 @@ Prof. Von Walden (Atmospheric Scientist) is a professor in the [Civil Engineerin
   <category>news</category>
   <category>logistics</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/antarctica-is-a-special-place-worth-protecting/</guid>
-  <pubDate>Mon, 13 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 13 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/antarctica-is-a-special-place-worth-protecting/bootScrubbing.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -866,7 +866,7 @@ Prof. Von Walden (Atmospheric Scientist) is a professor in the [Civil Engineerin
   <category>news</category>
   <category>deployment</category>
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/packing-up/</guid>
-  <pubDate>Thu, 09 Jan 2025 08:00:00 GMT</pubDate>
+  <pubDate>Thu, 09 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/packing-up/neely-tools.JPG" medium="image"/>
 </item>
 </channel>
