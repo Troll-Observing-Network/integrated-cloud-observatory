@@ -10,25 +10,7 @@
 <atom:link href="https://troll-observing-network.github.io/integrated-cloud-observatory/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.19</generator>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
-<item>
-  <title>It’s a SNOW DAY, VERSION 2!</title>
-  <dc:creator>Von P. Walden</dc:creator>
-  <link>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/snow-day-2/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>Schools occasionally have a “snow day”, when school is cancelled because of a big snow storm. But our research team recently had a different type of “snow day”. They went on a mini-expedition away from Troll Station to “play” in the snow. Specifically, they dug a pit to analyze the structure of the near-surface snow. Snow pit analysis is really important for the type of science that we’re doing at Troll. The stratigraphy (layering) of the top 1 meter of snow can impact how heat and light are transmitted in and out of the snow. So, researchers dig a pit and then sit in it for a couple of hours making measurements of density, conductivity, liquid water content and more. Luckily, it was nice and sunny for this “snow day”!</p>
-
-
-
- ]]></description>
-  <category>science</category>
-  <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/snow-day-2/</guid>
-  <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-</item>
+<lastBuildDate>Mon, 24 Feb 2025 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Goodbye, Troll…</title>
   <dc:creator>Von P. Walden</dc:creator>
@@ -859,6 +841,33 @@ Prof. Von Walden (Atmospheric Scientist) is a professor in the [Civil Engineerin
   <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/antarctica-is-a-special-place-worth-protecting/</guid>
   <pubDate>Mon, 13 Jan 2025 00:00:00 GMT</pubDate>
   <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/antarctica-is-a-special-place-worth-protecting/bootScrubbing.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Packing Up in the UK</title>
+  <dc:creator>Ryan R. Neely III</dc:creator>
+  <link>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/packing-up/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>It’s getting close to being time to go, and the reality of the trip is starting to sink in. There’s a mix of excitement and nervousness as I juggle the last-minute details and figure out everything that needs to be done before I leave. Packing has become an art form of sorts—balancing what I’ll need against what I think I’ll need and trying not to overdo it. It’s a delicate line to walk, especially knowing that there will be no next-day deliveries if I forget something important.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/packing-up/neely-tools.JPG" class="img-fluid figure-img"></p>
+<figcaption>A shelf in Neely’s toolbox</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <category>general</category>
+  <category>news</category>
+  <category>deployment</category>
+  <guid>https://troll-observing-network.github.io/integrated-cloud-observatory/posts/packing-up/</guid>
+  <pubDate>Thu, 09 Jan 2025 00:00:00 GMT</pubDate>
+  <media:content url="https://troll-observing-network.github.io/integrated-cloud-observatory/posts/packing-up/neely-tools.JPG" medium="image"/>
 </item>
 </channel>
 </rss>
